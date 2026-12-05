@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_zarr",
+  "package": "pydantic-zarr",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_zarr — مكتبة pydantic_zarr للغة APL للغة APL",
+  "description": "مكتبة pydantic_zarr للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_zarr.",
+  "entry": "pydantic_zarr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-zarr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_zarr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_zarr"
+}
